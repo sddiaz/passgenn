@@ -22,7 +22,7 @@ This simple password generator is nothing that hasn't been done a thousand times
 
 ### Links
 
-* Site URL: [@Netlify](https://my-first-password-generator.netlify.app/)
+* Site URL: [@Netlify](https://passgenn-simple.netlify.app/)
 
 ### What I learned
 
